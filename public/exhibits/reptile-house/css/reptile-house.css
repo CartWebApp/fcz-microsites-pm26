@@ -1,0 +1,16 @@
+div.fcz-header-container{
+    background-color: #F68B1F;
+    display: grid;
+    & ul{
+        max-width: 60%;
+        display: grid;
+        justify-self: center;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        gap: 3vw;
+        & li{
+            list-style: none;
+            color: white;
+            font-size: 48px;
+        }
+    }
+}
