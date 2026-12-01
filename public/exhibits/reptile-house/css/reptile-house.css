@@ -1,4 +1,45 @@
 footer {
     display: flex;
     background-color: #809A38;
+    grid-template-columns: 1fr 10fr;
+    align-items: center;
+
+}
+
+#fcz-breadcrumb-list-footer {
+    display: flex;
+    justify-content: space-around;
+    line-height: 40px;
+}
+
+#fcz-logo {
+    margin-left: 100px;
+}
+
+.footer-frogs {
+    margin-bottom: 0px;
+}
+
+footer-others {
+    margin-bottom: 0px;
+}
+
+footer-turtles {
+    margin-bottom: 0px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a, footer {
+    color: rgb(0, 0, 0);
+}
+
+#footer-title {
+    font-weight: bold;
+}
+
+.footer-line {
+    height: 200px;
 }
