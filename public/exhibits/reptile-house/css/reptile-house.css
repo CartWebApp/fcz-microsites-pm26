@@ -1,15 +1,33 @@
 div.fcz-header-container{
     background-color: #F68B1F;
-    display: grid;
-    & ul{
-        max-width: 60%;
-        display: grid;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    & a.fcz-logo-link{
+        display: inline-block;
+        margin: 1rem;
         justify-self: center;
-        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        align-self: center;
+
+
+    }
+    & nav{
+        text-align: center;
+        width: auto;
+        flex-grow: 1;
+        & a{
+            color: white;
+        }
+
+    }
+    & ul{
+        display: flex;
+        align-items: center;
+        justify-self: center;
         gap: 3vw;
         & li{
             list-style: none;
-            color: white;
+            color: white !important;
             font-size: 48px;
         }
     }
