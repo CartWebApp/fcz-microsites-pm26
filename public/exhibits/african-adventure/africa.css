@@ -1,0 +1,57 @@
+body {
+    background-color: beige;
+    margin: 0;
+}
+
+.fcz-header-container {
+    display: flex;
+    background-color: white;
+    height: 104px;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    padding: 8px;
+}
+.fcz-nav-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.fcz-nav-list * {
+    margin: 8px;
+    list-style: none;
+}
+
+.fcz-nav-list li a {
+    text-decoration: none;
+    color: black;
+}
+
+.fcz-logo {
+    height: 104px;
+}
+
+#video-main {
+    width: max-content;
+    height: 90vh;
+    margin-bottom: 0;
+}
+
+#popular-animals {
+    display: grid;
+    background-color: #33573C;
+    margin-top: 0;
+    height: 632px;
+    grid-template-rows: 1fr / 1fr;
+    justify-content: space-evenly;
+}
+
+.pop-card {
+    grid-row: 2;
+}
+
+#pop-animal-h2 {
+    align-self: center;
+}
