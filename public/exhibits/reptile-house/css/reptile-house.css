@@ -79,3 +79,21 @@ footer a {
     height: 200px;
     margin-left: 100px;
 }
+
+.hero-img {
+    filter: blur(5px);
+}
+
+.hero {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.page-title {
+    font-size: 96px;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
