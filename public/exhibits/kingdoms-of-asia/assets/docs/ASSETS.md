@@ -35,3 +35,30 @@
 ![alt text](<../../animals/mammals/siamang/images/monkey in tree on rope.jpg>) Photo by Optical Chemist: https://www.pexels.com/photo/gibbon-swinging-on-branch-in-thai-jungle-31628043/
 ![alt text](<../../animals/mammals/siamang/images/Siamang eating.jpg>) Photo by Julio M: https://www.pexels.com/photo/black-monkey-feeding-outdoors-14334814/
 
+![alt text](<../../animals/mammals/slothBear/images/Sloth Bear.jpg>) Photo by Regan Dsouza: https://www.pexels.com/photo/close-up-of-a-sloth-bear-in-natural-habitat-37146989/
+![alt text](<../../animals/mammals/slothBear/images/Sloth bear sunbathing.jpg>) Photo by Regan Dsouza: https://www.pexels.com/photo/playful-sloth-bear-in-captivity-displaying-liveliness-37148200/
+![alt text](<../../animals/mammals/slothBear/images/Sloth bears fighting.jpg>) Photo by Regan Dsouza: https://www.pexels.com/photo/two-sloth-bears-engaging-in-playful-interaction-37148196/
+![alt text](<../../animals/mammals/slothBear/images/baby sloth bears on log.jpg>) Photo by Regan Dsouza: https://www.pexels.com/photo/sloth-bears-climbing-wooden-structure-in-zoo-37148202/
+![alt text](<../../animals/mammals/slothBear/images/Sloth bear laying down.jpg>) Photo by Chungnhutphat: https://www.pexels.com/photo/bear-in-zoo-11655566/
+![alt text](<../../animals/mammals/slothBear/images/Sloth bear sitting.jpg>) Photo by Regan Dsouza: https://www.pexels.com/photo/relaxed-asian-black-bear-leaning-on-stick-outdoors-28762990/
+
+![alt text](../../animals/mammals/sulawesiBabirusa/images/Babirusa.jpg) Photo by Juan Felipe Ramírez: https://www.pexels.com/photo/north-sulawesi-babirusa-searching-for-food-18161202/
+![alt text](<../../animals/mammals/sulawesiBabirusa/images/Babirusa aura.jpg>) Photo by Richard Low Hong: https://www.pexels.com/photo/close-up-of-north-sulawesi-babirusa-7471363/
+![alt text](<../../animals/mammals/sulawesiBabirusa/images/Babirusa dirty.jpg>) Photo by hartono subagio: https://www.pexels.com/photo/babirusa-in-natural-habitat-with-earthy-tones-35376423/
+![alt text](<../../animals/mammals/sulawesiBabirusa/images/Babirusa sleepy.jpg>) Photo by Mikhail Nilov: https://www.pexels.com/photo/warthogs-lying-on-grass-in-forest-7723959/
+![alt text](<../../animals/mammals/sulawesiBabirusa/images/Babirusa sunset.png>) Image by <a href="https://pixabay.com/users/ggovastki-45967968/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10149279">Graziella Govastki</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=10149279">Pixabay</a>
+![alt text](<../../animals/mammals/sulawesiBabirusa/images/Babirusa drinking.jpg>) Image by <a href="https://pixabay.com/users/seareeds-536040/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=676813">SeaReeds</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=676813">Pixabay</a>
+
+![alt text](<../../animals/mammals/sumatranOrangutan/images/orangutan family.jpg>) Photo by  Nadirsyah Nadirsyah: https://www.pexels.com/photo/endearing-family-bond-among-orangutans-in-west-java-36569385/
+![alt text](<../../animals/mammals/sumatranOrangutan/images/Sumatran Orangutan.jpg>) Photo by Sreejith K: https://www.pexels.com/photo/mom-and-child-27741975/
+![alt text](<../../animals/mammals/sumatranOrangutan/images/orangutan fat.jpg>) Photo by Jeffrey Eisen: https://www.pexels.com/photo/close-up-shot-of-a-sitting-orangutan-7176750/
+![alt text](<../../animals/mammals/sumatranOrangutan/images/Orangutan freind.jpg>) Photo by Muhammad  Solikin: https://www.pexels.com/photo/two-adult-orangutans-resting-together-36894627/
+![alt text](<../../animals/mammals/sumatranOrangutan/images/orangutan standing.jpg>) Photo by Tri Martono AS: https://www.pexels.com/photo/orangutan-standing-on-grass-in-surakarta-39644657/
+![alt text](<../../animals/mammals/sumatranOrangutan/images/orangutan on vacation.jpg>) Photo by Petr Ganaj: https://www.pexels.com/photo/brown-ape-with-yellow-textile-4046067/
+
+![alt text](<../../animals/reptilesAndFish/komodoDragon/images/Komodo Dragon.jpg>) Photo by Chris F: https://www.pexels.com/photo/komodo-dragon-lying-on-rock-9394004/
+![alt text](<../../animals/reptilesAndFish/komodoDragon/images/dragon camo.jpg>) Photo by Labskiii: https://www.pexels.com/photo/big-predatory-animal-komodo-monitor-in-wildlife-6392699/
+![alt text](<../../animals/reptilesAndFish/komodoDragon/images/2 dragons.jpg>) Photo by Veronika Andrews: https://www.pexels.com/photo/komodo-dragons-resting-on-leafy-ground-40197856/
+![alt text](<../../animals/reptilesAndFish/komodoDragon/images/angey dragon.jpg>) Photo by Mehmet Turgut  Kirkgoz : https://www.pexels.com/photo/close-up-shot-of-a-komodo-dragon-on-the-ground-12165174/
+![alt text](<../../animals/reptilesAndFish/komodoDragon/images/smelly dragon.jpg>) Photo by Timon Cornelissen: https://www.pexels.com/photo/komodo-dragon-in-close-up-18622106/
+![alt text](<../../animals/reptilesAndFish/komodoDragon/images/dragon in water.jpg>) Photo by Petr Ganaj: https://www.pexels.com/photo/close-up-of-lizard-6541765/
