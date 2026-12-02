@@ -8,8 +8,8 @@ footer {
 
 #fcz-breadcrumb-list-footer {
     display: flex;
-    justify-content: space-around;
     line-height: 40px;
+    font-size: 24px;
 }
 
 #fcz-logo {
@@ -17,23 +17,16 @@ footer {
 }
 
 .footer-frogs {
-    margin-bottom: 0px;
-}
-
-footer-others {
-    margin-bottom: 0px;
-}
-
-footer-turtles {
-    margin-bottom: 0px;
-}
-
-a {
-    text-decoration: none;
+    margin-left: 30vw;
 }
 
 a, footer {
     color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
 }
 
 #footer-title {
@@ -42,4 +35,5 @@ a, footer {
 
 .footer-line {
     height: 200px;
+    margin-left: 100px;
 }
