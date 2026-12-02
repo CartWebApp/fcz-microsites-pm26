@@ -79,3 +79,16 @@ footer a {
     height: 200px;
     margin-left: 100px;
 }
+
+.animal-hero{
+    width: 100%;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    &.mossy-frog {
+        background-image: url("../assets/images/vietnamese-mossy-frog-hero.jpg");
+        background-position-y: -60vh;
+
+    }
+}
