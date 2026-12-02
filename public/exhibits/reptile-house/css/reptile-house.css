@@ -27,7 +27,6 @@ div.fcz-header-container{
         gap: 3vw;
         & li{
             list-style: none;
-            color: white !important;
             font-size: 48px;
         }
     }
