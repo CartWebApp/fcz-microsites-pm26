@@ -3,6 +3,7 @@ div.fcz-header-container{
     display: flex;
     width: 100%;
     justify-content: space-between;
+    
     & a.fcz-logo-link{
         display: inline-block;
         margin: 1rem;
@@ -30,4 +31,43 @@ div.fcz-header-container{
             font-size: 48px;
         }
     }
+}
+footer {
+    display: flex;
+    background-color: #809A38;
+    grid-template-columns: 1fr 10fr;
+    align-items: center;
+
+}
+
+#fcz-breadcrumb-list-footer {
+    display: flex;
+    line-height: 40px;
+    font-size: 24px;
+}
+
+#fcz-logo {
+    margin-left: 100px;
+}
+
+.footer-frogs {
+    margin-left: 30vw;
+}
+
+a, footer {
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+#footer-title {
+    font-weight: bold;
+}
+
+.footer-line {
+    height: 200px;
+    margin-left: 100px;
 }
