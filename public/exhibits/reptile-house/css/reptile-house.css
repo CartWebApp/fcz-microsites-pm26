@@ -198,6 +198,6 @@ article .mossy-frog-description {
     .bottom-hero-line {
         background-color: orange;
         height: 6px;
-        
+        border: none;
     }
 }
