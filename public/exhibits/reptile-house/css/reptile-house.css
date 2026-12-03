@@ -140,6 +140,22 @@ footer a {
     gap: 100px;
 }
 
+h2 {
+    font-size: 64px;
+    font-weight: lighter;
+}
+
+.header-separator {
+    left: 10%;
+    margin-top: -50px;
+    margin-bottom: 80px;
+    background-color: #A1C04C;
+    height: 6px;
+    border: none;
+    width: 1000px;
+    margin-left: 0px;
+}
+
 .animal-hero {
     display: flex;
     width: 100%;
