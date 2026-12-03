@@ -193,10 +193,11 @@ article .mossy-frog-description {
         height: 784px;
         object-fit: cover;
         object-position: center;
-
-    hr {
-        background-color: orange;
     }
 
+    .bottom-hero-line {
+        background-color: orange;
+        height: 6px;
+        
     }
 }
