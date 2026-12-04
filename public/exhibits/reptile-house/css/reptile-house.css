@@ -83,6 +83,7 @@ footer a {
 
 #footer-title {
     font-weight: bold;
+
 }
 
 .footer-line {
@@ -164,15 +165,6 @@ article .mossy-frog-description {
     }
 }
 
-#poison-dart-frog-hero {
-    display: flex;
-    height: 698px;
-    width: 613px;
-    justify-content: right;
-    align-items: right;
-    border-radius: 10%;
-}
-
 .bottom-hero {
     position: relative;
 
@@ -210,4 +202,8 @@ article .mossy-frog-description {
         margin-left: auto;
         margin-right: 0;
     }
+}
+
+.poison-dart-frog-hero {
+    border-radius: 40;
 }
