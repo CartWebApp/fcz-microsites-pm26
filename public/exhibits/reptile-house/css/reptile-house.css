@@ -183,9 +183,9 @@ article .mossy-frog-description {
         font-size: 64px;
         color: white;
         font-family: "libre-franklin";
+        font-weight: 200px;
         bottom: 8px;
         right: 16px;
-        font-size: 64px;
         transform: translateX(-20px);
     }
 
@@ -195,13 +195,19 @@ article .mossy-frog-description {
         object-fit: cover;
         object-position: center;
     }
-}
 
-.bottom-hero-line {
-    background-color: orange;
-    height: 6px;
-    transform: translateY(-45px);
-    border-radius: 9px;
-    border: none;
-    width: 1176px;
+    & #natural-green {
+        color: #D2FF54
+    }
+
+    & .bottom-hero-line {
+        background-color: orange;
+        height: 6px;
+        transform: translateY(-62px);
+        border-radius: 9px;
+        border: none;
+        width: 1176px;
+        margin-left: auto;
+        margin-right: 0;
+    }
 }
