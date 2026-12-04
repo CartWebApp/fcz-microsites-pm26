@@ -186,6 +186,7 @@ article .mossy-frog-description {
         bottom: 8px;
         right: 16px;
         font-size: 64px;
+        transform: translateX(-20px);
     }
 
     img {
@@ -194,10 +195,13 @@ article .mossy-frog-description {
         object-fit: cover;
         object-position: center;
     }
+}
 
-    .bottom-hero-line {
-        background-color: orange;
-        height: 6px;
-        border: none;
-    }
+.bottom-hero-line {
+    background-color: orange;
+    height: 6px;
+    transform: translateY(-45px);
+    border-radius: 9px;
+    border: none;
+    width: 1176px;
 }
