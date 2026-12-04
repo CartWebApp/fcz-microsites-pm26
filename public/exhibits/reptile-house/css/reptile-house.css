@@ -64,11 +64,6 @@ footer {
 #fcz-logo {
     margin-left: 100px;
 }
-
-.footer-frogs {
-    margin-left: 30vw;
-}
-
 a,
 footer {
     color: rgb(0, 0, 0);
@@ -79,10 +74,9 @@ footer a {
     text-decoration: none;
 }
 
-#footer-title {
+.footer-title {
     font-weight: bold;
 }
-
 .footer-line {
     height: 200px;
     margin-left: 100px;
@@ -136,7 +130,6 @@ footer a {
 
 .fcz-breadcrumb-list {
     display: flex;
-    width: 1px;
     gap: 100px;
 }
 
@@ -210,4 +203,26 @@ article .mossy-frog-description {
         transform: scaleX(-1);
         color: white;
     }
+}
+
+.home-cards {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.image-card {
+    width: 560px;
+    height: 720px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 40px;
+}
+.card-name {
+    line-height: 82px;
+    background-color: #F68B1F;
+    font-size: 36px;
+    font-weight: lighter;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    margin-top: -100px;
 }
