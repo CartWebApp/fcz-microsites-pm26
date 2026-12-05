@@ -121,7 +121,14 @@ footer a {
     left: 50%;
     transform: translate(-50%, -50%);
 }
-
+.page-description {
+    margin-top: 60px;
+    font-size: 48px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
 .breadcrumb-section {
     position: absolute;
     bottom: 8px;
@@ -395,7 +402,7 @@ h2 {
     font-weight: lighter;
 }
 
-.header-separator {
+.header-separator-index {
     left: 10%;
     margin-top: -50px;
     margin-bottom: 80px;
@@ -464,6 +471,7 @@ article .mossy-frog-description {
 
 .bottom-hero {
     position: relative;
+    margin-top: 80px;
 
     .texts,
     p {
@@ -508,6 +516,7 @@ article .mossy-frog-description {
     display: flex;
     justify-content: center;
     text-align: center;
+    flex-wrap: wrap;
 }
 .image-card {
     width: 480px;
@@ -526,4 +535,30 @@ article .mossy-frog-description {
     border-bottom-left-radius: 40px;
     border-bottom-right-radius: 40px;
     margin-top: -23px;
+}
+#others-cards {
+    display: flex;
+    flex-wrap: wrap;
+}
+.header-separator {
+    background-color: #A1C04C;
+    height: 24px;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+}
+.header-separator-bottom {
+    background-color: #F68B1F;
+    height: 8px;
+    border: none;
+    border-radius: 9px;
+    width: 1176px;
+}
+.view-all {
+    background-color: #A1C04C;
+    width: 200px;
+    color: black;
+    font-size: 32px;
+    padding: 16px;
+    border-radius: 40px;
 }
