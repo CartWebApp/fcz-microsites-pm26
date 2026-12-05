@@ -119,7 +119,7 @@ div.fcz-header-container {
 .animal-hero {
     position: relative;
     width: 100%;
-    height: 70vh;
+    height: 80vh;
     margin-bottom: 10vh;
 
     & div.blur {
@@ -158,7 +158,18 @@ div.fcz-header-container {
 
 }
 
-hr.orange-side{
+.main-container {
+    display: flex;
+    flex-direction: row;
+
+    & div.orange-side {
+        width: 100px;
+        align-self: stretch;
+        background-color: #F68B1F;
+    }
+}
+
+hr.orange-side {
     width: 100px;
     height: 100%;
 }
@@ -211,22 +222,24 @@ article .mossy-frog-description {
     }
 }
 
-article .mossy-frog-conservation{
+article .mossy-frog-conservation {
     display: flex;
     flex-direction: column;
     background-color: #FBCC9D;
     align-items: center;
-    & h2{
+
+    & h2 {
         margin-bottom: 3%;
     }
-    & p{
+
+    & p {
         align-self: center;
         width: 40%;
         margin-top: 3%;
     }
 }
 
-article .mossy-frog-behavior{
+article .mossy-frog-behavior {
     display: flex;
     background-repeat: no-repeat;
     background-position: center;
@@ -234,45 +247,79 @@ article .mossy-frog-behavior{
     width: 100%;
     height: 60vh;
     color: white;
-    &.img{
+    justify-content: start;
+
+    &.img {
         background-image: url("../assets/images/vietnamese-mossy-frog-behavior.webp");
         background-position-y: 30%;
         transform: scaleX(-1);
     }
-    & .mossy-overlay-box-behavior{
+
+    & .mossy-overlay-box-behavior {
+        transform: scaleX(-1);
         display: flex;
         position: relative;
         background-color: rgba(0, 0, 0, .5);
         height: 100%;
         width: 30%;
-        left: 0 !important;
+        left: 0;
         align-items: center;
         flex-direction: column;
     }
-    & hr.orange{
+
+    & hr.orange {
         background-color: #F68B1F;
         border: none;
         border-radius: 9px;
         height: 6px;
         width: 90%;
     }
-    & h2, p{
-        transform: scaleX(-1);
+
+    & h2,
+    p {
         width: 70%;
         margin-bottom: 1%;
     }
 }
 
-.main-container{
+section.mossy-frog-habitat-placement {
+    position: relative;
+}
+
+section.mossy-frog-habitat-container {
+    position: absolute;
     display: flex;
-    flex-direction: row;
-    & div.orange-side{
-        width: 100px;
-        height: 100%;
-        background-color: #F68B1F;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    top: 45vh;
+
+    & section.mossy-frog-habitat {
+        display: flex;
+        flex: row;
+        width: 70%;
+        height: 40vh;
+        background-color: #FBCC9D;
+        box-shadow: black;
+
+        & section.information-container {
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+        }
     }
 }
 
+section.mossy-frog-bottom{
+    display: flex;
+    margin-top: 26vh;
+    margin-bottom: 10vh;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5%;
+    background-color: #A1C04C;
+}
 
 footer {
     display: flex;
